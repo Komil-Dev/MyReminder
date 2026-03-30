@@ -1,0 +1,15 @@
+{
+  "users": {
+    "6681379041": {
+      "balance": 0,
+      "totalEarned": 0,
+      "totalSpent": 0
+    }
+  },
+  "expenses": [],
+  "tasks": [],
+  "streak": {
+    "count": 0,
+    "lastDate": null
+  }
+}
