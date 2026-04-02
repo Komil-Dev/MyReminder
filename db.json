@@ -11,5 +11,8 @@
   "streak": {
     "count": 0,
     "lastDate": null
-  }
+  },
+  "projects": [],
+  "aiChats": {},
+  "workLog": []
 }
