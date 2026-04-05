@@ -128,7 +128,7 @@ bot.action("plan", (ctx) => {
     `📅 KUNLIK REJA
 
 🌅 ERTALAB
-┌ 05:30 – 06:00  📖 Uni tayyorgarlik
+┌ 05:30 – 06:00  📖 University tayyorgarlik
 ├ 06:00 – 06:20  🇰🇷 Koreys tili
 └ 06:20 – 06:30  📕 Kitob (5 bet)
 
@@ -540,7 +540,7 @@ cron.schedule(
   () => {
     bot.telegram.sendMessage(
       ADMIN_ID,
-      `⏰ 5 daqiqadan keyin:\n📖 05:30 — Uni tayyorgarlik boshlanadi!\n\nHozir tayyorlan 💪`,
+      `⏰ 5 daqiqadan keyin:\n📖 05:30 — University tayyorgarlik boshlanadi!\n\nHozir tayyorlan 💪`,
     );
   },
   { timezone: "Asia/Seoul" },
@@ -553,7 +553,7 @@ cron.schedule(
     bot.telegram.sendMessage(
       ADMIN_ID,
       `🌅 ERTALAB VAQTI!\n\n` +
-        `📖 05:30 – Uni tayyorgarlik (30 min)\n` +
+        `📖 05:30 – University tayyorgarlik (30 min)\n` +
         `🇰🇷 06:00 – Koreys tili (20 min)\n` +
         `📕 06:20 – Kitob o'qish (10 min)\n\n` +
         `Sog'lom boshlanish = muvaffaqiyatli kun! 💪`,
@@ -568,7 +568,7 @@ cron.schedule(
   () => {
     bot.telegram.sendMessage(
       ADMIN_ID,
-      `⏰ 5 daqiqadan keyin:\n🇰🇷 06:00 — Koreys tili (20 min)\n\nUni tayyorgarlikni tugat!`,
+      `⏰ 5 daqiqadan keyin:\n🇰🇷 06:00 — Koreys tili (20 min)\n\nUniversity tayyorgarlikni tugat!`,
     );
   },
   { timezone: "Asia/Seoul" },
