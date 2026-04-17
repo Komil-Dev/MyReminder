@@ -686,7 +686,7 @@ cron.schedule(
   { timezone: "Asia/Seoul" },
 );
 
-// 17:30 — Koreys tili vaqti
+// 17:30 — Koreys tili 
 cron.schedule(
   "30 17 * * *",
   () => {
